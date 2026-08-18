@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#07090d" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Horizon Wing</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="sky"></canvas>
+
+    <header class="hud-top">
+      <div class="chip">
+        <span class="k">ALT</span>
+        <span id="alt">0000</span>
+      </div>
+      <div class="chip">
+        <span class="k">SPD</span>
+        <span id="spd">000</span>
+      </div>
+      <div class="chip gold">
+        <span class="k">RINGS</span>
+        <span id="rings">0</span>
+      </div>
+    </header>
+
+    <div id="compass"><span id="hdg">N 000</span></div>
+    <div id="toast"></div>
+
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <p class="eyebrow">MOBILE FLIGHT SIM</p>
+        <h1>HORIZON WING</h1>
+        <p class="lede">Take off from the ridge, thread gold rings, and keep the wings level over the islands.</p>
+        <ul>
+          <li>Left stick: pitch and roll</li>
+          <li>Right slider: throttle</li>
+          <li>Hold BRAKE to bleed speed</li>
+        </ul>
+        <button id="startBtn" type="button">TAKE OFF</button>
+      </div>
+    </div>
+
+    <div id="crash" class="overlay hidden">
+      <div class="card">
+        <p class="eyebrow">AIRFRAME LOST</p>
+        <h2 id="crashTitle">Down</h2>
+        <p id="crashDetail">You hit the terrain.</p>
+        <button id="retryBtn" type="button">RELAUNCH</button>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div id="stick" class="stick">
+        <div class="base"><div id="knob" class="knob"></div></div>
+        <span>ATTITUDE</span>
+      </div>
+      <div class="right-col">
+        <button id="brake" type="button">BRAKE</button>
+        <div id="throttle" class="throttle">
+          <div id="thrFill" class="thr-fill"></div>
+          <div id="thrKnob" class="thr-knob"></div>
+          <span>THR</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

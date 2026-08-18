@@ -1,0 +1,9 @@
+{
+  "name": "horizon-wing",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Mobile flight simulator PWA",
+  "scripts": {
+    "start": "npx --yes serve -l 4177 ."
+  }
+}
